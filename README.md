@@ -207,4 +207,4 @@ php artisan route:list --path=admin   # 查看后台路由
 
 ## 许可
 
-源码使用条款见根目录 `LICENSE` 与 `源码使用声明.txt`。
+源码使用条款见根目录 `LICENSE`。
